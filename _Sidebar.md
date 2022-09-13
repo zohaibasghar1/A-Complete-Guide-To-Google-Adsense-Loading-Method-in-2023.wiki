@@ -1,0 +1,1 @@
+[A Complete Guide To Google Adsense Loading Method in 2022](https://fadixd.com/google-adsense-loading-method/)
